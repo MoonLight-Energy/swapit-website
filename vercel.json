@@ -2,9 +2,12 @@
  "trailingSlash": false,
  "rewrites": [
   {
+   "source": "/:view(riders|hosts|investors|environment|markets|team|privacy)",
+   "destination": "/:view.html"
+  },
+  {
    "source": "/(.*)",
-   "destination": "/"
+   "destination": "/index.html"
   }
- ],
- "cleanUrls": true
+ ]
 }
