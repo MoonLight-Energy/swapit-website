@@ -124,7 +124,7 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,summary:focus-visible{out
  @media(max-width:900px){.doors{grid-template-columns:minmax(0,1fr)}.door{min-height:320px}}
  </style>
  <section class="doors" aria-label="Choose your page">
-  <a class="door" href="/riders"><img src="img/riders-door.jpg?v=4" alt="" style="object-position:45% 50%"><div><div class="eyebrow" style="color:#fff">For riders</div><h2>Swap, do not wait</h2><p>A full battery in under two minutes for £5, and no batteries charging in your home.</p><span>Join the launch list</span></div></a>
+  <a class="door" href="/riders"><img src="img/riders-door.jpg?v=4" alt="" style="object-position:45% 50%"><div><div class="eyebrow" style="color:#fff">For riders</div><h2>Swap, do not wait</h2><p>A full battery in under two minutes for £5 with a subscription, and no batteries charging in your home.</p><span>Join the launch list</span></div></a>
   <a class="door" href="/hosts"><img src="img/forecourt.jpg" alt="" style="object-position:85% 75%"><div><div class="eyebrow" style="color:#fff">For businesses</div><h2>Earn from every swap</h2><p>Host an Energy Hub on your London site. No cost to you, and you take 30% of every swap.</p><span>Host an Energy Hub</span></div></a>
   <a class="door" href="/investors"><img src="img/moped.jpg" alt="" style="object-position:70% 60%"><div><div class="eyebrow" style="color:#fff">For investors</div><h2>Back the network</h2><p>How Swap It earns from every swap, and how to join one of our Investor Days.</p><span>Investor information</span></div></a>
  </section>
@@ -908,7 +908,7 @@ footer .in.legal{display:block;margin-top:28px;padding-top:18px;border-top:1px s
 <script>
 {
 const $=id=>document.getElementById(id);
-const steps=[['Scan','Scan the QR code on the Energy Hub with the Swap It app and pay £5.'],['Swap','Put your flat battery in the bay that opens and take the fully charged one.'],['Secure','Close the bay doors. Your old battery starts charging straight away.'],['Ride','Back on the road with a full battery, in under two minutes.']];
+const steps=[['Scan','Scan the QR code on the Energy Hub with the Swap It app. Swaps are £5 each with a subscription.'],['Swap','Put your flat battery in the bay that opens and take the fully charged one.'],['Secure','Close the bay doors. Your old battery starts charging straight away.'],['Ride','Back on the road with a full battery, in under two minutes.']];
 const sh=steps.map(([t,d],i)=>`<div class="step"><span>${String(i+1).padStart(2,'0')}</span><h3>${t}</h3><p>${d}</p></div>`).join('');
 document.querySelectorAll('.steps').forEach(e=>e.innerHTML=sh);
 const fq=(id,l)=>$(id).innerHTML=l.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
