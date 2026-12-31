@@ -468,6 +468,8 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,summary:focus-visible{out
  .band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,9,12,.88) 0,rgba(8,9,12,.62) 45%,rgba(8,9,12,.15) 80%)}
  .band .in{position:relative;z-index:1;padding-top:clamp(64px,9vw,136px);padding-bottom:clamp(64px,9vw,136px)}
  .band .copy{max-width:560px}.band .eyebrow{color:#fff}.band p{color:#e3e5ec;font-size:18px}
+ .band .badge{position:absolute;inset:auto;z-index:2;top:clamp(40px,6vw,90px);right:clamp(20px,5vw,72px);width:clamp(140px,22vw,320px);height:auto;object-fit:contain;filter:drop-shadow(0 10px 24px rgba(0,0,0,.45))}
+ @media(max-width:800px){.band .badge{position:relative;top:auto;right:auto;display:block;margin:24px 20px 0 auto;width:160px}}
  .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;margin-top:24px;max-width:520px;background:rgba(255,255,255,.25)}
  .pair div{background:rgba(10,11,15,.75);padding:18px}
  .pair span{display:block;font-size:14px;color:#c7cad5}
@@ -475,6 +477,7 @@ a:focus-visible,.btn:focus-visible,input:focus-visible,summary:focus-visible{out
  </style>
  <section class="band" aria-label="Rider referral programme">
   <img src="img/moped.jpg" alt="" style="object-position:70% 60%">
+  <img class="badge" src="img/3plus3.png" alt="Swap It 3+3 referral scheme" width="640" height="224">
   <div class="in"><div class="copy">
    <div class="eyebrow">The 3+3 scheme</div>
    <h2>Refer a rider and you both get 3 free swaps</h2>
